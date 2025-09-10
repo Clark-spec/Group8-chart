@@ -1,0 +1,68 @@
+body {
+      background-color: #0d0d0d;
+      color: white;
+      font-family: 'Arial Black', sans-serif;
+    }
+    h2 {
+      color: #fff;
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.5rem;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    .team-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 40px;
+    }
+    .team-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      width: 100%;
+      max-width: 900px;
+    }
+    .team-card {
+      background-color: transparent;
+      border: 2px solid #b22222;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      border-radius: 10px;
+      transition: 0.3s;
+      width: 220px;
+    }
+    .team-card:hover {
+      background-color: #b22222;
+      border: 2px solid white;
+      transform: translateY(-5px);
+    }
+    .team-img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 3px solid #b22222;
+      transition: 0.3s;
+      margin-bottom: 15px;
+    }
+    .team-img:hover {
+        border: 3px solid #ffffff;
+    }
+    .role {
+      font-size: 1.1rem;
+      font-weight: bold;
+      color: #b22222;
+      margin-bottom: 5px;
+    }
+    .name {
+      font-size: 1rem;
+      color: #fff;
+    }
+    .center-card {
+      align-self: center;
+    }
